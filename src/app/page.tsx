@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge"
 import { ArrowRight, Bot, Zap, Target, Users, CheckCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Home — Asif Langrah",
+  title: "Home — Riffat Ismail",
   description:
     "AI Automation Expert specializing in RAG systems, intelligent agents, and workflow automation. Transform your business with cutting-edge AI solutions.",
 }
